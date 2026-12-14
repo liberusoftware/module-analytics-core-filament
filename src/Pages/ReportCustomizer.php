@@ -2,7 +2,7 @@
 
 namespace Liberu\Foundation\AnalyticsCoreFilament\Pages;
 
-use Liberu\Foundation\Organizations\Http\Middleware\SetFilamentDefaultTenant;
+use Liberu\Foundation\OrganizationsFilament\Http\Middleware\SetFilamentDefaultTenant;
 use Liberu\CRM\SalesWorkspace\Services\ReportingService;
 use Barryvdh\DomPDF\Facade\Pdf;
 use Filament\Actions\Action;
